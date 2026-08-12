@@ -16,6 +16,12 @@
 // [11] iPhonePop  iPhone popularity score
 // [12] gameId     Unique GameDistribution platform ID
 var games = [
+        ["Bubble_Shooter_Pirate_Treasures", "/games/bubble-shooter-pirate-treasures/", "", "", "https://img.gamedistribution.com/ceccfc14ea414640840979ab92790710-1280x720.jpg", "Desktop iPadOld iPadNew iPhone AndroidLow AndroidMid AndroidHigh", "Puzzle BubbleShooter New Landscape", "2026-08-12", 91, 89, 86, 84, "ceccfc14ea414640840979ab92790710"],
+    ["Park_Fever", "/games/park-fever/", "", "", "https://img.gamedistribution.com/b434d014d65640d8a1582af70665f0d5-512x384.jpg", "Desktop iPadOld iPadNew iPhone AndroidLow AndroidMid AndroidHigh", "Parking Puzzle New Landscape", "2026-08-12", 90, 88, 85, 82, "b434d014d65640d8a1582af70665f0d5"],
+    ["Sniper_for_Brainrot", "/games/sniper-for-brainrot/", "", "", "https://img.gamedistribution.com/e41aeb486db5460c972b56afe000e727-512x384.jpg", "Desktop iPadOld iPadNew iPhone AndroidLow AndroidMid AndroidHigh", "Sniper Action Portrait", "2026-08-12", 93, 90, 87, 85, "e41aeb486db5460c972b56afe000e727"],
+    ["Bubble_Game_3", "/games/bubble-game-3/", "", "", "https://img.gamedistribution.com/27673bc45d2e4b27b7cd24e422f7c257-512x384.jpg", "Desktop iPadOld iPadNew iPhone AndroidLow AndroidMid AndroidHigh", "Puzzle Bubble New Landscape", "2026-08-12", 88, 94, 94, 94, "27673bc45d2e4b27b7cd24e422f7c257"],
+
+
         ["Witchy_Sisters_Relax_Puzzle", "/games/witchy-sisters-relax-puzzle/", "", "", "https://img.gamedistribution.com/155fcf825be24068b12da9a1127695d9-512x384.jpg", "Desktop iPadOld iPadNew iPhone AndroidLow AndroidMid AndroidHigh", "Puzzle Match Sort New Landscape", "2026-08-06", 90, 88, 85, 82, "155fcf825be24068b12da9a1127695d9"],
     ["Siege_Break", "/games/siege-break/", "", "", "https://img.gamedistribution.com/23b2fe26392247f49fb73598a5797e16-512x384.jpg", "Desktop iPadOld iPadNew iPhone AndroidLow AndroidMid AndroidHigh", "Strategy Defense New Portrait", "2026-08-06", 92, 89, 86, 83, "23b2fe26392247f49fb73598a5797e16"],
     ["Dynamons_9", "/games/dynamons-9/", "", "", "https://img.gamedistribution.com/200443b8a09a402ea935508e948f04fb-512x384.jpg", "Desktop iPadOld iPadNew iPhone AndroidLow AndroidMid AndroidHigh", "RPG Monster New Landscape", "2026-08-06", 94, 92, 90, 87, "200443b8a09a402ea935508e948f04fb"],
@@ -128,6 +134,46 @@ var games = [
 // features   List of game highlights (displayed on detail page)
 // tags       Topic tags (for tag aggregation pages and SEO optimization)
 var gameDetails = {
+            "Bubble_Shooter_Pirate_Treasures": {
+        gameId: "ceccfc14ea414640840979ab92790710",
+        desc: "Play Bubble Shooter Pirate Treasures free unblocked online no download no install, fun pirate treasure bubble match 3 puzzle game for kids teens adults, offline playable school safe HTML5 browser game works on mobile phone tablet desktop PC.",
+        players: "3.0k",
+        rating: "4.7",
+        overview: "Bubble Shooter Pirate Treasures is top free unblocked pirate themed bubble shooter puzzle game playable online without any download or installation, fully offline supported and school safe for mobile phones, tablets and desktop PCs. Set sail on a tropical ocean pirate adventure and enjoy endless bubble popping gameplay with smooth one-tap touch controls. Aim colorful bubble clusters, match 3 or more identical bubbles to create huge combos, fill treasure progress bars to unlock exclusive pirate wallpapers, unique bubble skins and special power-up boosters. Keep incoming bubble walls away from the fail line to survive longer and beat your personal high score. Zero time pressure casual gameplay ideal for short school breaks and daily relaxation, no signup required to launch instantly in any modern web browser.",
+        howToPlay: "Play Bubble Shooter Pirate Treasures free unblocked on all devices: Tap screen to aim and shoot colored bubble orbs at upper clusters. Match three or more same bubbles to pop and clear them, build chain combos to speed up treasure progress. Collect treasure meter rewards to unlock pirate backgrounds, bubble skins and powerful boosters. Prevent the bubble wall from touching the bottom fail line to avoid game over. Use special booster bubbles to clear massive bubble areas and collect more ocean treasure quickly.",
+        features: ["Unblocked pirate bubble shooter puzzle game", "Endless ocean treasure hunting mode", "Combo chain match mechanics", "Unlock pirate skins & scene backgrounds", "Special bubble power-up boosters", "Offline playable without WiFi", "Mobile & desktop cross support"],
+        tags: ["Puzzle", "Bubble Shooter", "Match 3", "Pirate", "Ocean", "Treasure", "Unblocked Games", "Free To Play", "No Download", "Offline Playable", "School Allowed", "HTML5", "Mobile Friendly", "Single Player", "Browser Game", "Relaxing"]
+    },
+    "Park_Fever": {
+        gameId: "b434d014d65640d8a1582af70665f0d5",
+        desc: "Play Park Fever free unblocked online no download, fun traffic parking logic puzzle game for all ages, offline relaxing school friendly HTML5 browser game playable on mobile desktop.",
+        players: "2.5k",
+        rating: "4.6",
+        overview: "Park Fever is fun free unblocked traffic parking puzzle game playable instantly online with zero installation, offline supported and school friendly for all mobile and desktop devices. Solve chaotic car traffic jams by sliding buses, sedans and vans in the correct directional order to clear parking lanes and free trapped waiting passengers. Every level brings new complex parking layouts with mixed vehicle types, requiring careful forward planning and logical thinking to avoid blocking paths. Relaxing low-stress casual gameplay with hundreds of unique puzzle stages, no harsh time limits, simple drag-and-drop controls perfect for brain training breaks at home or school.",
+        howToPlay: "Play Park Fever free unblocked on any device: Drag cars, buses and vans along their arrow direction to slide them across parking grids. Clear blocked exit routes to release waiting passengers. Plan vehicle moving order to avoid dead-end traffic jams. Complete all passenger pickup objectives to unlock harder parking puzzle layouts. Take your time with no countdown timer, use logic to solve every traffic stage at your own pace.",
+        features: ["Traffic jam parking logic puzzles", "Multi-type vehicle sliding gameplay", "Passenger rescue mission objectives", "Hundreds of unique parking layouts", "No time limit stress free play", "Offline playable without internet", "School safe casual brain game"],
+        tags: ["Puzzle", "Parking", "Traffic", "Logic", "Brain Teaser", "Casual", "Unblocked Games", "Free To Play", "No Download", "Offline Playable", "School Friendly", "HTML5", "Mobile Friendly", "Single Player", "Browser Game"]
+    },
+    "Sniper_for_Brainrot": {
+        gameId: "e41aeb486db5460c972b56afe000e727",
+        desc: "Play Sniper for Brainrot free unblocked online no download, exciting sniper shooting survival adventure game for teens adults, offline playable school safe HTML5 portrait browser game mobile desktop.",
+        players: "3.2k",
+        rating: "4.8",
+        overview: "Sniper for Brainrot is exciting free unblocked sniper survival action game playable online without download, offline supported, optimized for mobile portrait screens and desktop computers. Grab your sniper rifle and shoot floating balloons to spawn unique Brainrot creatures, then rush toward the safe zone before massive tsunami waves sweep the map. Farther long-range shots spawn rarer collectible Brainrot variants, unlock 87 distinct creature types to fill your collection gallery. Earn in-game coins to upgrade sniper firearms, customize character skins and expand your home base storage space. Challenge friends for high score rankings, fast-paced survival gameplay with constant wave pressure and endless collectible progression.",
+        howToPlay: "Play Sniper for Brainrot free unblocked mobile & desktop: Aim sniper crosshair at floating balloons and tap to shoot. Hit balloons to generate Brainrot creatures and sprint toward safe zone before tsunami arrives. Long-distance shots unlock rare exclusive Brainrot collectibles. Earn rewards to purchase stronger sniper guns and custom character skins. Expand your base to store all 87 unique creature variants you collect during survival runs.",
+        features: ["Sniper shooting survival gameplay", "Tsunami safe zone escape mechanic", "87 unique Brainrot collectibles", "Sniper rifle upgrade system", "Character skin customization", "Offline playable no network", "Vertical mobile portrait layout"],
+        tags: ["Action", "Sniper", "Shooting", "Survival", "Collectible", "Brainrot", "Unblocked Games", "Free To Play", "No Download", "Offline Playable", "HTML5", "Mobile Friendly", "Single Player", "Browser Game", "Adventure"]
+    },
+    "Bubble_Game_3": {
+        gameId: "27673bc45d2e4b27b7cd24e422f7c257",
+        desc: "Play Bubble Game 3 free unblocked online no download, classic bubble popping match puzzle game for kids adults, offline relaxing school allowed HTML5 browser game mobile desktop.",
+        players: "1.8k",
+        rating: "4.5",
+        overview: "Bubble Game 3 is timeless free unblocked classic bubble shooter puzzle game playable instantly online with no install, offline playable for mobile phones and desktop browsers. Shoot colorful bubble spheres to match groups of three or more identical orbs and clear the board completely before the bubble wall drops down. Simple intuitive aiming mechanics, bright vibrant bubble visuals and smooth pop animation effects deliver relaxing casual fun for every age group. Multiple difficulty tiers and endless arcade mode let you chase your personal best score during short daily game breaks, zero registration required to start playing immediately.",
+        howToPlay: "Play Bubble Game 3 free unblocked all devices: Aim bubble launcher at upper bubble clusters and tap to fire orbs. Match three or more bubbles of same color to pop and clear them from the board. Stop descending bubble wall from hitting bottom boundary to avoid game over. Clear full bubble boards to advance to harder puzzle rounds, aim carefully to create big matching combos for high score bonuses.",
+        features: ["Classic arcade bubble shooter rules", "Endless high score arcade mode", "Smooth bubble pop animations", "Multi difficulty level tiers", "Simple one-tap controls", "Offline playable without WiFi", "Stress free casual relaxation"],
+        tags: ["Puzzle", "Bubble Shooter", "Match", "Arcade", "Casual", "Relaxing", "Unblocked Games", "Free To Play", "No Download", "Offline Playable", "HTML5", "Mobile Friendly", "Single Player", "Browser Game"]
+    },
 
         "Witchy_Sisters_Relax_Puzzle": {
         gameId: "155fcf825be24068b12da9a1127695d9",
